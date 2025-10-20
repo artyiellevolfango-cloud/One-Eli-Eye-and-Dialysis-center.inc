@@ -1,0 +1,459 @@
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  color: #333;
+  background: #f9f9f9;
+}
+
+/* Header */
+header {
+  background: #004aad;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header .logo h1 {
+  font-size: 1.4rem;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffdd57;
+}
+
+/* Hero Section */
+#hero {
+  background: url("https://tse4.mm.bing.net/th/id/OIP.iI3oL_8ZGXa3rJKTgbhXWAHaDv?rs=1&pid=ImgDetMain&o=7&rm=3") center/cover no-repeat;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  position: relative;
+}
+
+#hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-content h2 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.btn {
+  background: #ffdd57;
+  color: #333;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: #ffc107;
+}
+
+/* Sections */
+.section-padding {
+  padding: 4rem 5%;
+  background: #fff;
+  margin-bottom: 2rem;
+}
+
+.container h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  color: #004aad;
+}
+
+/* Profile Cards */
+.profile-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.profile-card {
+  background: #f0f8ff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-5px);
+}
+
+.profile-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+/* Services */
+#services ul {
+  list-style: none;
+  columns: 2;
+  gap: 2rem;
+}
+
+#services li {
+  margin-bottom: 0.8rem;
+  padding-left: 1.2rem;
+  position: relative;
+}
+
+#services li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #004aad;
+  font-weight: bold;
+}
+
+/* Contact Form */
+#contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 600px;
+  margin: auto;
+}
+
+#contact input, #contact textarea {
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
+
+#contact button {
+  align-self: flex-start;
+}
+
+/* Footer */
+footer {
+  background: #004aad;
+  color: #fff;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* space sa pagitan ng logo at title */
+}
+
+.logo img {
+  width: 100px;   /* adjust size */
+  height: auto;
+}
+
+/* Logo + Header Styling */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.contact-info {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.contact-logo img {
+  width: 150px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.contact-info p {
+  margin: 5px 0;
+  font-size: 16px;
+  color: #333;
+}
+/* About Us Section */
+#about {
+  padding: 60px 20px;        /* space sa paligid */
+  background: #fff;          /* white background */
+  color: #333;               /* dark gray text */
+  text-align: center;        /* center heading lang */
+}
+
+#about h2 {
+  font-size: 2rem;
+  color: #004aad;            /* blue na bagay sa header mo */
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+#about p {
+  max-width: 900px;          /* limit width para hindi sobrang lapad */
+  margin: 0 auto 20px auto;  /* center align + spacing */
+  line-height: 1.8;          /* dagdag line spacing */
+  font-size: 1.05rem;
+  text-align: justify;       /* pantay yung paragraph */
+}
+
+/* Services Section */
+#services {
+  padding: 40px 20px;
+  background: #f8f9fc;       /* light gray/blue background */
+  text-align: center;
+}
+
+#services h2 {
+  font-size: 1.8rem;
+  color: #004aad;
+  margin-bottom: 30px;
+}
+
+#services ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  max-width: 800px;
+  text-align: left;          /* align items sa left */
+}
+
+#services ul li {
+  margin: 10px 0;
+  font-size: 1.05rem;
+}
+
+#services ul li::before {
+  content: "✔";              /* checkmark symbol */
+  color: #004aad;
+  margin-right: 10px;
+}
+#about p {
+  max-width: 900px;         /* limit para hindi sobrang lapad */
+  margin: 0 auto 20px auto; /* center + spacing between paragraphs */
+  line-height: 1.8;         /* dagdag spacing sa pagitan ng lines */
+  font-size: 1.05rem;       /* tamang laki lang ng font */
+  text-align: justify;      /* pantay ang left and right */
+  color: #333;              /* dark gray text for readability */
+}
+/* Clinic Hours */
+#clinic-hours {
+  padding: 48px 20px;
+  background: #ffffff;
+  color: #333;
+}
+
+#clinic-hours .container {
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+#clinic-hours h2 {
+  color: #004aad;
+  font-size: 2rem;
+  margin-bottom: 24px;
+}
+
+/* Desktop table */
+.hours-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 auto 18px auto;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  display: table; /* visible on desktop */
+}
+
+.hours-table thead th {
+  text-align: left;
+  padding: 14px 16px;
+  background: #f1f6ff;
+  color: #004aad;
+  font-weight: 600;
+  border-bottom: 2px solid rgba(0,0,0,0.05);
+}
+
+.hours-table tbody td,
+.hours-table tbody th {
+  padding: 12px 16px;
+  border-bottom: 1px solid #eee;
+  vertical-align: middle;
+  font-size: 1rem;
+  text-align: left;
+}
+
+.hours-table tbody tr.today {
+  background: linear-gradient(90deg, rgba(255,236,179,0.3), rgba(255,251,240,0.3));
+}
+
+/* Mobile cards (hidden on large screens) */
+.hours-cards {
+  display: none;
+}
+
+.hours-cards .card {
+  border: 1px solid #e6eefc;
+  border-radius: 8px;
+  padding: 14px;
+  margin: 10px auto;
+  max-width: 560px;
+  text-align: left;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+}
+
+.hours-cards .card strong {
+  display: block;
+  color: #004aad;
+  font-size: 1.05rem;
+  margin-bottom: 6px;
+}
+
+.hours-cards .card .times {
+  color: #333;
+  line-height: 1.5;
+}
+
+.hours-cards .card.today {
+  border-left: 4px solid #ffcc00;
+  background: rgba(255,244,220,0.6);
+}
+
+/* Note */
+#clinic-hours .note {
+  margin-top: 12px;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Responsive rules */
+@media (max-width: 900px) {
+  .hours-table { display: none; } /* hide table on small screens */
+  .hours-cards { display: block; } /* show stacked cards */
+}
+/* 🔹 Navigation menu styles */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  background: #0077b6;   /* Blue header background */
+  padding: 15px;
+  margin: 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  color: #ffdd00;  /* Highlight when hover or active */
+}
+
+/* 🔹 Appointment section styles */
+#book-appointment {
+  padding: 50px 20px;
+  background: #f8f9fa;
+}
+
+#book-appointment h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #0077b6;
+}
+
+/* 🔹 Appointment form styles */
+.appointment-form {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.appointment-form .form-group {
+  margin-bottom: 15px;
+}
+
+.appointment-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.appointment-form input,
+.appointment-form select,
+.appointment-form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.appointment-form button {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background: #0077b6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.appointment-form button:hover {
+  background: #005f86;
+}
+
